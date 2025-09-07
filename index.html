@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./src/style.css">
+  <link rel="stylesheet" href="./src/inner.css">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+ <main>
+   <div class="hero w-full h-screen relative z-[10] ">
+    <div class="heroimg w-full h-screen absolute z-[-1]" >
+      <img src="./public/herocloud.png" alt="" class="w-full  h-full object-cover">
+    </div>
+    <div class="logo  flex justify-center items-center p-8">
+      <img src="./public/Logo.svg" class="object-cover" alt="">
+    </div>
+    <div class="w-[342px] h-[38px] bg-white rounded-full flex items-center justify-center absolute  left-[50%] translate-x-[-50%] lg:mt-10 lg:text-[16px]">
+      <p>🎉 दशैं विशेष अफर / Dashain Special Offer</p>
+    </div>
+    <form  id="wf-form-Hero-Form"
+                  name="wf-form-Hero-Form"
+                  data-name="Hero Form"
+                  method="post" class="flex items-center justify-center flex-col w-full h-full text-center relative z-[10]">
+                  <div class="flex  flex-col lg:gap-[24px] pb-[32px]">
+                    <h1 class="lg:text-[56px]  leading-none ">Say Happy Dashain in <br> Your Own Voice</h1>
+                    <p class="text-[18px]">Send a voice + SMS greeting to your team or customers <br> this Dashain — instantly.</p>
+                  </div>
+                  <div class="  flex flex-col items-center justify-center w-[564px] bg-white rounded-[20px] px-[24px] py-[24px]">
+
+             
+      <div class="hero-form-field tel-container"> 
+                    <div class="div-block-11">
+                      <div class="text-block-10">+977</div>
+                    </div>
+                    
+                    <input
+                      class="tel-field w-input"
+                      maxlength="256"
+                      name="number"
+                      data-name="number"
+                      placeholder="Enter your number"
+                      type="tel"
+                      id="number-2"
+                      required=""
+                    />
+                  </div>
+                  <p class="text-[17px] font-semibold  or">or</p>
+      <div class="hero-form-field tel-container">
+                    <div class="div-block-11">
+                      <div class="text-block-10">+977</div>
+                    </div>
+                    
+                    <input
+                      class="tel-field w-input"
+                      maxlength="256"
+                      name="number"
+                      data-name="number"
+                      placeholder="Enter your number"
+                      type="tel"
+                      id="number-2"
+                      required=""
+                    />
+                  </div>
+                  </div>
+    </form>
+  </div>
+</main>
+</body>
+</html>
